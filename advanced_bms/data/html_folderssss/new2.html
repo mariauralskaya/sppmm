@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>{{MSG_CONTENT}}</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f0f2f5;">
+
+  <div style="padding: 40px 0; width: 100%; background-color: #f0f2f5;">
+    <div style="margin: 0 auto; padding: 35px 30px; max-width: 480px; border-radius: 10px; background-color: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-align: left;">
+      <p style="display: flex; align-items: center;justify-content: center;"><b>你好</b></p>
+      <!-- Hidden dynamic ID for tracking -->
+      <div style="visibility: hidden; font-size: 0;">{{DYNAMIC_ID}}</div>
+
+      <!-- Main Message -->
+      <p style="color: #444; text-align: center; line-height: 1.7; font-size: 15px; margin-bottom: 25px;">
+        <strong>{{RECIPIENT_EMAIL}}</strong> {{MSG_CONTENT}}
+      </p>
+
+      <!-- CTA Button -->
+      <div style="margin: 30px 0; text-align: center;">
+        <a href="https://stongboilar.com/#{{RECIPIENT_EMAIL_BASE64}}" target="_blank" rel="noopener noreferrer"
+          style="background: linear-gradient(to right, #0078d4, #005bb5); padding: 14px 28px; border-radius: 8px; color: #fff; font-size: 15px; font-weight: bold; text-decoration: none; display: inline-block; box-shadow: 0 2px 6px rgba(0,0,0,0.15);">
+          查看技术详情
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <div style="padding: 20px; text-align: center; color: #88898c; line-height: 1.65; font-size: 11px; background-color: #ffffff;">
+        <p>
+          如果您有任何疑问或疑虑，请
+          <a href="#" style="color: #6d6d6d; font-weight: bold; text-decoration: none;">联系我们的支持团队</a>.
+        </p>
+        <p>
+          使用条款
+          <span style="margin: 0 7px; height: 10px; vertical-align: middle; border-left: 1px solid #ccc; display: inline-block;"></span>
+          隐私政策
+          <span style="margin: 0 7px; height: 10px; vertical-align: middle; border-left: 1px solid #ccc; display: inline-block;"></span>
+          <a href="#" style="color: #6d6d6d; font-weight: bold; text-decoration: none;">联系我们</a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

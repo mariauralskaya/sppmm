@@ -1,0 +1,32 @@
+[
+  {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "username": "nasibaabdurakhmanova21@gmail.com",
+    "password": "yjxf faqj nvao tigu",
+    "security": "starttls", 
+    "sender_name": "gmail"
+  },
+    {
+    "host": "cn-durkhardt-weber.net",
+    "port": 6791,
+    "username": "cn-durkhardt-weber.net-vmta",
+    "password": "Aa123123123",
+    "security": "tls"
+  },
+    {
+    "host": "wiinstarplastic.com",
+    "port": 6791,
+    "username": "wiinstarplastic.com-vmta",
+    "password": "Aa123123123",
+    "security": "tls"
+  },
+   {
+    "host": "hbsinosfar.com",
+    "port": 6791,
+    "username": "hbsinosfar.com-vmta",
+    "password": "Aa123123123",
+    "security": "tls"
+  }
+]
+
